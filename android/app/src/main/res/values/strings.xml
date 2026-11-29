@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Regain Study</string>
+    <string name="accessibility_service_label">Regain Study Distraction Shield</string>
+    <string name="accessibility_service_description">Detects and blocks YouTube, YouTube Shorts, and Instagram during your active Regain Study focus sessions.</string>
+</resources>

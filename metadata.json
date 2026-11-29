@@ -1,0 +1,6 @@
+{
+  "name": "Regain Study",
+  "description": "Deep-focus study timer, ambient soundscapes, distraction shield rules, and study insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
